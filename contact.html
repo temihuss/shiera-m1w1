@@ -1,44 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
     <title>Contact Us</title>
 </head>
+
 <body>
-     <header>
+    <div class="container">
+    <header>
+        <a href="index.html" class="logo">Tesnim <span>Huss</span></a>
         <nav>
-        <a href="index.html">Home</a> &nbsp;
-        <a href="projects.html">Projects</a> &nbsp;
-        <a href="contact.html">Contact me</a> &nbsp;
+            <a href="index.html"><span>Home</span></a>
+            <a href="projects.html"><span>Projects</span></a>
+            <a href="contact.html"><span>Contact me</span></a>
         </nav>
-        <hr>
-      </header>
-    <main>
-        <section>
+        
+    </header>
+    <main class="contact-container">
+    <section class="contact-info">
         <h1>Get in Touch</h1>
         <ul>
             <li>
-                <strong>Email:</strong> tesnimhussien432@gmail.com
+                <strong>Email:</strong> 
+                <a href="mailto:tesnimhussien432@gmail.com">tesnimhussien432@gmail.com</a>
             </li>
             <li>
-                <strong>Telegram Username:</strong> @temihuss
+                <strong>Telegram:</strong> 
+                <a href="https://t.me" target="_blank">@temihuss</a>
             </li>
         </ul>
-        </section>
+    </section>
 
-        <section>
-            <h2>Fill the form</h2>
-            <form  method="post">
+    <section class="contact-form">
+        <h2>Fill the form</h2>
+        <form method="post" class="cool-form">
+            <div class="form-group">
                 <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
-                <br> <br>
-                <label for="message">Your Message here:</label><br><br>
-                <textarea name="message" id="message" rows="5" cols="20" placeholder="write here!"></textarea>
-                <br> <br>
-                <input type="submit" value="submit">
-            </form>
-        </section>
-    </main>
+                <input type="email" id="email" name="email" placeholder="yourname@example.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Your Message here:</label>
+                <textarea name="message" id="message" rows="5" placeholder="Write here!"></textarea>
+            </div>
+            
+            <input type="submit" value="Submit Message" class="submit-btn">
+        </form>
+    </section>
+</main>
+
+</div>
 </body>
+
 </html>

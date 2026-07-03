@@ -13,7 +13,7 @@
     --space-1: 8px;
     --space-2: 16px;
     --space-3: 24px;
-    --space-4: 4rem;
+    --space-4: 6rem;
 
 }
 
@@ -215,24 +215,254 @@ nav a:hover {
 }
 
 
-.card img{
+.card img {
 
-    width:100%;
+    width: 100%;
 
-    height:220px;
+    height: 220px;
 
-    object-fit:cover;
+    object-fit: cover;
 
-    display:block;
+    display: block;
 
 }
 
-.recipe-img{
+.recipe-img {
 
-    object-fit:contain !important;
+    object-fit: contain !important;
 
-    background:#fff;
+    background: #fff;
 
-    padding:px;
+    padding: px;
 
-} 
+}
+
+.contact-container {
+    max-width: 600px;
+    margin: var(--space-4) auto;
+    padding: 0 var(--space-3);
+    font-family: var(--font-body);
+}
+
+.contact-info h1 {
+    font-family: var(--font-heading);
+    color: var(--color-font2);
+    margin-bottom: var(--space-2);
+}
+
+.contact-info ul {
+    list-style: none;
+}
+
+.contact-info li {
+    font-size: 1.1rem;
+    color: var(--color-font1);
+    margin-bottom: var(--space-1);
+}
+
+.contact-info a {
+    color: var(--color-font1);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+.contact-info a:hover {
+    color: var(--color-font2);
+}
+
+.contact-form h2 {
+    font-family: var(--font-heading);
+    color: var(--color-font1);
+    margin-bottom: var(--space-2);
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: var(--space-1);
+}
+
+.form-group label {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    margin-bottom: var(--space-1);
+    color: var(--color-font1);
+}
+
+.form-group input[type="email"],
+.form-group textarea {
+    padding: var(--space-2);
+    width: 100%;
+    font-size: 1rem;
+    font-family: var(--font-body);
+    border: 2px solid var(--color-font1);
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2 ease;
+}
+
+.form-group input[type="email"]:focus,
+.form-group textarea:focus {
+    border-color: var(--color-font2);
+    box-shadow: 0 0 8px var(--color-font2);
+}
+
+.submit-btn{
+    width: 100%;
+    padding: var(--space-3);
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background-color: var(--color-font1);
+    font-size: 1.3rem;
+    font-family: var(--font-heading);
+    font-weight: 500;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2 ease, transform 0.1s ease;
+}
+
+.submit-btn:hover {
+    background: var(--color-font2);
+}
+
+.submit-btn:active {
+    transform: scale(0.98);
+}
+
+@media (max-width:768px){
+
+    header{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .logo{
+        font-size: 2rem;
+        margin-bottom: .5rem;
+    }
+
+    nav{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        width: 100%;
+    }
+
+    nav a{
+        margin-left: 0;
+        font-size: 1.1rem;
+    }
+
+    .hero-section{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 3rem;
+        padding: 10rem 2rem 4rem;
+    }
+
+    .text{
+        width: 100%;
+    }
+
+    .text h1{
+        font-size: 2.3rem;
+    }
+
+    .greeting{
+        font-size: 1.1rem;
+    }
+
+    .description,
+    .sub-description{
+        font-size: 1rem;
+    }
+
+    .img-container img{
+        width: 220px;
+        height: 220px;
+    }
+
+    .proj_text{
+        margin-top: 10rem;
+        padding: 0 1.5rem;
+    }
+
+    .proj_text h1{
+        font-size: 2.3rem;
+    }
+
+    .proj_image{
+        grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+        padding: 2rem;
+        gap: 1.5rem;
+    }
+
+    .contact-container{
+        margin-top: 10rem;
+        padding: 0 2rem;
+    }
+
+    .contact-info h1{
+        text-align: center;
+    }
+
+    .contact-form h2{
+        font-size: 1.8rem;
+    }
+
+    .submit-btn{
+        font-size: 1.1rem;
+    }
+
+}
+
+@media (min-width:1280px){
+
+    header{
+        padding: 1rem 5rem;
+    }
+
+    .hero-section{
+        padding: 8rem 12%;
+        gap: 7rem;
+    }
+
+    .text h1{
+        font-size: 4rem;
+    }
+
+    .greeting{
+        font-size: 1.5rem;
+    }
+
+    .description,
+    .sub-description{
+        font-size: 1.3rem;
+    }
+
+    .img-container img{
+        width: 370px;
+        height: 370px;
+    }
+
+    .proj_text h1{
+        font-size: 3.5rem;
+    }
+
+    .proj_image{
+        grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    }
+
+    .contact-container{
+        max-width: 800px;
+    }
+
+}
